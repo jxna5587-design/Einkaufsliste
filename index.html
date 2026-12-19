@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>Meine Einkaufsliste</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="top">
+      <div>
+        <p class="eyebrow">Einfach einkaufen</p>
+        <h1>🛒 Einkaufsliste</h1>
+        <p class="subtitle">Alles im Blick – direkt auf deinem Handy.</p>
+      </div>
+      <span class="save-status">● Automatisch gespeichert</span>
+    </header>
+
+    <section class="card">
+      <form id="addForm">
+        <input id="itemInput" maxlength="80" placeholder="Was brauchst du?" autocomplete="off" required>
+        <button class="primary" type="submit">＋ Hinzufügen</button>
+      </form>
+      <div class="tools">
+        <select id="category" aria-label="Kategorie">
+          <option>Allgemein</option>
+          <option>Obst & Gemüse</option>
+          <option>Getränke</option>
+          <option>Milchprodukte</option>
+          <option>Backwaren</option>
+          <option>Haushalt</option>
+          <option>Sonstiges</option>
+        </select>
+        <button type="button" id="exportBtn">⬇ Liste exportieren</button>
+        <button type="button" id="printBtn">Drucken</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="stats">
+        <span id="count">0 Artikel</span>
+        <span id="progressText">0 % erledigt</span>
+      </div>
+      <div class="progress-track"><span id="progress"></span></div>
+      <ul id="items"></ul>
+      <div id="empty" class="empty">Deine Liste ist noch leer.<br>Füge oben deinen ersten Artikel hinzu. ✨</div>
+      <div class="tools">
+        <button id="clearDone" type="button">Erledigte entfernen</button>
+        <button id="clearAll" type="button">Liste leeren</button>
+      </div>
+    </section>
+    <p class="footer">Die Liste wird automatisch in diesem Browser auf diesem Gerät gespeichert.</p>
+  </main>
+</body>
+</html>
